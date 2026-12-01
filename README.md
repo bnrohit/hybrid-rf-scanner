@@ -38,6 +38,8 @@ For coherent raw-ADC aperture imaging, add a TI DCA1000-class raw data capture p
 
 ## Install
 
+Python 3.11 or 3.12 is required for this maintenance release. Python 3.10 cannot install the patched filelock development dependency reported by CI; do not downgrade the dependency or bypass the audit. Upgrade and validate the target environment before adopting this release.
+
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
